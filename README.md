@@ -6,8 +6,8 @@
 
 *Building software. Solving problems. Creating possibilities.*
 
-[![GitHub](https://img.shields.io/badge/GitHub-CarlosGervasio-181717?style=flat-square&logo=github)](https://github.com/CarlosGervasio)
-![Visitors](https://visitor-badge.laobi.icu/badge?page_id=CarlosGervasio.CarlosGervasio)
+[![GitHub](https://img.shields.io/badge/GitHub-CarlosGervasCJ-181717?style=flat-square&logo=github)](https://github.com/CarlosGervasCJ)
+![Visitors](https://visitor-badge.laobi.icu/badge?page_id=CarlosGervasCJ.CarlosGervasCJ)
 
 </div>
 
@@ -64,8 +64,8 @@ A minha abordagem combina pensamento analítico, aprendizagem contínua e resolu
 
 <div align="center">
 
-![Carlos's GitHub Stats](https://github-readme-stats.vercel.app/api?username=CarlosGervasio&show_icons=true&theme=dark&hide_border=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=CarlosGervasio&layout=compact&theme=dark&hide_border=true)
+![Carlos's GitHub Stats](https://github-readme-stats.vercel.app/api?username=CarlosGervasCJ&show_icons=true&theme=dark&hide_border=true&count_private=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=CarlosGervasCJ&layout=compact&theme=dark&hide_border=true)
 
 </div>
 
