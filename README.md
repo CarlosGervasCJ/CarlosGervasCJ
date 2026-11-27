@@ -47,6 +47,7 @@ A minha abordagem combina pensamento analítico, aprendizagem contínua e resolu
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 ![Tkinter](https://img.shields.io/badge/Tkinter-FF6F00?style=flat-square&logo=python&logoColor=white)
 ![CustomTkinter](https://img.shields.io/badge/CustomTkinter-1F6AA5?style=flat-square&logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-00979D?style=flat-square&logo=python&logoColor=white)
 ![Pygame](https://img.shields.io/badge/Pygame-00979D?style=flat-square&logo=python&logoColor=white)
 
 **Ferramentas & Plataformas**
