@@ -4,8 +4,6 @@
 
 **Software Developer · Python Developer · Technology Enthusiast**
 
-*Building software. Solving problems. Creating possibilities.*
-
 [![GitHub](https://img.shields.io/badge/GitHub-CarlosGervasCJ-181717?style=flat-square&logo=github)](https://github.com/CarlosGervasCJ)
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=CarlosGervasCJ.CarlosGervasCJ)
 
@@ -80,7 +78,5 @@ A minha abordagem combina pensamento analítico, aprendizagem contínua e resolu
 ---
 
 <div align="center">
-
-*"Building software. Solving problems. Creating possibilities."*
 
 </div>
