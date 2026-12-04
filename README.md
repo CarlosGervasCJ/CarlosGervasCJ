@@ -11,7 +11,7 @@
 
 ---
 
-## 👨‍💻 Sobre mim
+## Sobre mim
 
 Sou um programador focado no desenvolvimento de soluções de software, com particular interesse em **automação**, **desenvolvimento de aplicações** e **engenharia de software**.
 
@@ -19,7 +19,7 @@ A minha abordagem combina pensamento analítico, aprendizagem contínua e resolu
 
 ---
 
-## 🎯 Áreas de especialização
+## Áreas de especialização
 
 | Área | Descrição |
 |------|-----------|
@@ -31,7 +31,7 @@ A minha abordagem combina pensamento analítico, aprendizagem contínua e resolu
 
 ---
 
-## 🛠️ Tecnologias & Ferramentas
+## Tecnologias & Ferramentas
 
 **Linguagens**
 
@@ -59,7 +59,7 @@ A minha abordagem combina pensamento analítico, aprendizagem contínua e resolu
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
 
@@ -69,11 +69,11 @@ A minha abordagem combina pensamento analítico, aprendizagem contínua e resolu
 
 ---
 
-## 🚀 Actualmente
+## Actualmente
 
-- 🔨 A desenvolver **projectos independentes** de software
-- 📚 A aprofundar conhecimentos em **engenharia de software**
-- 🔭 A explorar novas tecnologias para a criação de **soluções digitais**
+- A desenvolver **projectos independentes** de software
+- A aprofundar conhecimentos em **engenharia de software**
+- A explorar novas tecnologias para a criação de **soluções digitais**
 
 ---
 
